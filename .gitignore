@@ -1,0 +1,21 @@
+# Environment
+.env
+.cache
+
+# Data files — Delta Lake tables are local only
+data/
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

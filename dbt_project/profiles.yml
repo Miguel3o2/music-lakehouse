@@ -1,0 +1,12 @@
+music_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: 127.0.0.1
+      port: 5433
+      user: music_user
+      password: music_pass
+      dbname: music_lakehouse
+      schema: gold
+      threads: 1

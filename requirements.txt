@@ -1,0 +1,7 @@
+spotipy==2.24.0
+python-dotenv==1.0.1
+deltalake==0.18.2
+pandas==2.2.2
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.30
+dbt-postgres==1.8.2

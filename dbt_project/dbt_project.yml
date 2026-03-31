@@ -1,0 +1,18 @@
+name: music_lakehouse
+version: '1.0.0'
+config-version: 2
+
+profile: music_lakehouse
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  music_lakehouse:
+    staging:
+      +schema: silver
+      +materialized: view
+    marts:
+      +schema: gold
+      +materialized: table

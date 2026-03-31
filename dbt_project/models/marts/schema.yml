@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: top_tracks
+    description: "Top 100 global tracks with replay engagement metrics"
+    columns:
+      - name: rank
+        tests: [not_null, unique]
+      - name: track_name
+        tests: [not_null]
+      - name: artist_name
+        tests: [not_null]
+      - name: play_count
+        tests: [not_null]
+      - name: replay_category
+        tests:
+          - accepted_values:
+              values: ['highly replayed', 'moderate replays', 'casual listen']
+
+  - name: top_artists
+    description: "Top 100 global artists with popularity tier classification"
+    columns:
+      - name: rank
+        tests: [not_null, unique]
+      - name: artist_name
+        tests: [not_null, unique]
+      - name: popularity_tier
+        tests:
+          - accepted_values:
+              values: ['mainstream', 'popular', 'rising']
+
+  - name: genre_reach
+    description: "Top 100 genre tags ranked by listener reach"
+    columns:
+      - name: rank
+        tests: [not_null, unique]
+      - name: tag_name
+        tests: [not_null, unique]
+      - name: genre_tier
+        tests:
+          - accepted_values:
+              values: ['mega genre', 'major genre', 'niche genre', 'micro genre']
