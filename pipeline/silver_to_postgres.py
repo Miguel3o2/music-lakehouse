@@ -56,7 +56,6 @@ def run():
     log.info("=== Silver → PostgreSQL Load Started ===")
     engine = get_engine()
 
-    # Create silver schema if it doesn't exist
     with engine.begin() as conn:
         conn.execute(text("CREATE SCHEMA IF NOT EXISTS silver"))
         conn.execute(text("CREATE SCHEMA IF NOT EXISTS gold"))

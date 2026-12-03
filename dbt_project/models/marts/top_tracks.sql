@@ -1,4 +1,3 @@
--- Gold: Top tracks ranked by play count with listener engagement ratio
 with base as (
     select
         track_name,
